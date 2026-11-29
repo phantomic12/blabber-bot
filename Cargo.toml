@@ -40,7 +40,7 @@ tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 # Codec support for songbird's symphonia-based mixer. Songbird requests no
 # codecs by default; these cover AAC/ALAC/MP3 in MP4 plus symphonia's defaults
 # (Matroska/WebM, Ogg, Wave, FLAC, PCM, Vorbis).
-symphonia = { version = "0.5", features = ["aac", "alac", "isomp4", "mp3"] }
+symphonia = { version = "0.6", features = ["aac", "alac", "isomp4", "mp3"] }
 
 [profile.release]
 lto = "thin"
